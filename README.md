@@ -82,7 +82,7 @@ flowchart TB
 | [MoltBot Hub](https://github.com/TimoLeDozo/MoltBot-Hub) | Un rôle par moteur, l'échelle de repli local puis cloud, un titulaire par capacité choisi au banc, une porte humaine sur l'irréversible |
 | [Infrastructure](https://github.com/TimoLeDozo/Infrastructure) | <!-- mesure:outils -->944<!-- /mesure --> outils indexés, <!-- mesure:sondes -->175<!-- /mesure --> sondes qui savent échouer, un sas pour tout logiciel tiers, une note sur 20 pour chaque module |
 
-Les trois premiers dépôts sont du code extrait de l'infrastructure, testé et installable. Les dépôts exploités restent privés. Les vitrines publient une méthode, jamais une topologie. Chacune a son journal daté, dernier relevé le <!-- mesure:maj -->06/12/2026<!-- /mesure -->.
+Les trois premiers dépôts sont du code extrait de l'infrastructure, testé et installable. Les dépôts exploités restent privés. Les vitrines publient une méthode, jamais une topologie. Chacune a son journal daté, dernier relevé le <!-- mesure:maj -->07/12/2026<!-- /mesure -->.
 
 #### Stack
 
