@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-sombre.svg"><img src="assets/banniere-clair.svg" alt="Timothé Cagin, ingénieur Icam 2026, IA appliquée. Je fais travailler plusieurs IA ensemble, et je vérifie ce qu'elles font." width="100%"></picture>
+<img src="assets/banniere.png" alt="Timothé Cagin, ingénieur Icam 2026, IA appliquée. Je fais travailler plusieurs IA ensemble, et je vérifie ce qu'elles font." width="100%">
 
 Elles lisent, trient, codent et se relisent. Je fixe les règles, je mesure, et je garde les décisions qui comptent. Je cherche un CDI à Paris, et j'installe aussi l'IA dans des PME avec [ICARUS](https://icarus-ia.fr).
 
