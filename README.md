@@ -41,7 +41,7 @@ Un outil retenu passe ensuite un examen de son code, puis un essai face à celui
 | [agent-supply-gate](https://github.com/TimoLeDozo/agent-supply-gate) | Lit une extension d'agent avant son installation |
 | [local-llm-bench](https://github.com/TimoLeDozo/local-llm-bench) | Trouve le modèle local qui réussit chaque tâche |
 | [MoltBot Hub](https://github.com/TimoLeDozo/MoltBot-Hub) | La méthode : qui écrit, qui vérifie, qui décide |
-| [Infrastructure](https://github.com/TimoLeDozo/Infrastructure) | La méthode : <!-- mesure:outils -->1127<!-- /mesure --> outils indexés, <!-- mesure:sondes -->222<!-- /mesure --> sondes qui savent échouer |
+| [Infrastructure](https://github.com/TimoLeDozo/Infrastructure) | La méthode : <!-- mesure:outils -->1146<!-- /mesure --> outils indexés, <!-- mesure:sondes -->229<!-- /mesure --> sondes qui savent échouer |
 
 **Technique** : Python, PowerShell, JavaScript, Ollama, MCP, RAG, n8n, Power Automate, SharePoint, Docker, Linux, Git.
 
@@ -53,7 +53,7 @@ Un outil retenu passe ensuite un examen de son code, puis un essai face à celui
 
 ## Limites
 
-Les dépôts exploités restent privés : ces vitrines publient la méthode et ses limites. Compteurs d'outils relevés le <!-- mesure:maj -->31/12/2026<!-- /mesure -->.
+Les dépôts exploités restent privés : ces vitrines publient la méthode et ses limites. Compteurs d'outils relevés le <!-- mesure:maj -->02/01/2027<!-- /mesure -->.
 
 ## In English
 
